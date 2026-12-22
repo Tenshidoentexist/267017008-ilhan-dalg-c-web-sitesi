@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri | 𖣂 VOID Tattoo Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body><header>
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="VOID Tattoo Studio Ana Sayfa">
+        <span class="logo-mark">𖣂</span>
+        <span>VOID</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="galeri.html" class="active-link">Galeri</a>
+        <a href="sss.html">SSS</a>
+        <a href="iletisim.html" class="btn btn-primary">İletişim &amp; Randevu</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">☰</button>
+    </div>
+  </header>
+  <main>
+    <div class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Ana Sayfa</a>
+          <span>/</span>
+          <span>Galeri</span>
+        </div>
+        <h1>Galeri</h1>
+        <p>
+          Stile göre filtreleyebilir veya herhangi bir kartın üzerine tıklayarak tasarım detayını
+          büyük görünümde inceleyebilirsin.
+        </p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="filters" role="tablist" aria-label="Dövme Stili Filtreleri">
+          <button class="filter-btn active" data-filter="all">Tümü</button>
+          <button class="filter-btn" data-filter="fineline">Fine Line</button>
+          <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+          <button class="filter-btn" data-filter="geometric">Geometrik</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="artModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Kapat">✕</button>
+      <div class="modal-art" id="modalArt"></div>
+      <span class="card-tag" id="modalCategory"></span>
+      <h3 id="modalTitle" style="font-size: 2rem; margin-bottom: 0.4rem;"></h3>
+      <p id="modalDesc" style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.25rem;"></p>
+      <a href="iletisim.html" class="btn btn-primary">Bu Stil İçin Randevu Al</a>
+    </div>
+  </div>
+<footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="logo" style="font-size: 1.35rem; margin-bottom: 0.35rem;">
+          <span class="logo-mark">𖣂</span>
+          <span>VOID TATTOO STUDIO</span>
+        </div>
+        <p>İstanbul • Özgün Tasarım &amp; Minimalist Dövme Stüdyosu</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="sss.html">SSS</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+
+      <p>© <span id="year"></span> 𖣂 VOID Tattoo Studio.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
